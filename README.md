@@ -15,7 +15,7 @@ The system simulates an industrial drilling process with coordinated control of 
 * Ensures safe operation by preventing motion beyond defined mechanical limits using sensor constraints
 
 
-## 🔌 Inputs and Outputs
+## Inputs and Outputs
 
 ### Sensors (Inputs)
 
